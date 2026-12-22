@@ -1,0 +1,81 @@
+{% extends 'layout.html' %}
+
+{% block pageTitle %}
+You will need to upload evidence - Get help to buy food and milk (Healthy Start)
+{% endblock %}
+
+{% block beforeContent %}
+  <div class="govuk-phase-banner">
+    <p class="govuk-phase-banner__content">
+      <strong class="govuk-tag govuk-phase-banner__content__tag">
+        Beta
+      </strong>
+      <span class="govuk-phase-banner__text">
+        This is a new service – your <a class="nhsuk-link" href="https://online1.snapsurveys.com/Healthy_Start_Beta_Banner_Feedback">feedback</a> will help us to improve it.
+      </span>
+    </p>
+  </div>
+  {{ backLink({
+      "href": "javascript:history.go(-1)",
+      "text": "Go back"
+  }) }}
+{% endblock %}
+
+{% block content %}
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-two-thirds">
+
+    <div class="nhsuk-form-group nhsuk-file-upload" data-module="nhsuk-file-upload">
+      <h1 class="nhsuk-label-wrapper">
+        <label class="nhsuk-label nhsuk-label--xl" for="file-hint">
+          Upload a file
+        </label>
+      </h1>
+
+      <p>You still need to show us evidence of:</p>
+
+      <ul class="nhsuk-list nhsuk-list--bullet">
+        <li>your passport</li>
+        <li>proof of your address, this could be a bank statement or recent utility bill</li>
+        <li>your child's British passport</li>
+        <li>proof that you have no recourse to public funds, for example a home office letter</li>
+        <li>proof of your earned income from the previous month, for example a recent bank statement</li>
+      </ul>
+
+      <details class="nhsuk-details">
+        <summary class="nhsuk-details__summary">
+          <span class="nhsuk-details__summary-text">
+            Rules for evidence files
+          </span>
+        </summary>
+        <div class="nhsuk-details__text">
+          <p>Evidence must be:</p>
+        <ul class="nhsuk-list nhsuk-list--bullet">
+          <li>readable, not blurry</li>
+          <li>the right way up - not upside down or sideways</li>
+          <li>JPG, JPEG, PNG or PDF format</li>
+          <li>no more than 8MB</li>
+        </ul>
+      </div>
+      </details>
+
+      <details class="nhsuk-details">
+        <summary class="nhsuk-details__summary">
+          <span class="nhsuk-details__summary-text">
+            I'm using an iPhone or iPad
+          </span>
+        </summary>
+        <div class="nhsuk-details__text">
+          <p>Any photos you take of your evidence may be in HEIC format. This is also known as HEIF. We cannot accept photos in this format.</p>
+          <p>To check if you need to change your Camera settings to make JPEG your default image format, visit <a href="https://support.apple.com/en-gb/HT207022#:~:text=Capturing%20this%20media" rel="noopener" target="_blank">Apple Support's advice (opens in a new tab)</a> on this.</p>
+        </div>
+      </details>
+
+      <input class="nhsuk-file-upload__input" id="file-hint" name="file-hint" type="file">
+    </div>
+    <div class="nhsuk-button-group">
+      <a class="nhsuk-button" href="evidence-relates-to">Save and continue<a>
+    </div>
+  </div>
+</div>
+{% endblock %}

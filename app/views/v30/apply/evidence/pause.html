@@ -1,0 +1,54 @@
+{% extends 'layout.html' %}
+
+{% block pageTitle %}
+You will need to upload evidence - Get help to buy food and milk (Healthy Start)
+{% endblock %}
+
+{% block beforeContent %}
+  <div class="govuk-phase-banner">
+    <p class="govuk-phase-banner__content">
+      <strong class="govuk-tag govuk-phase-banner__content__tag">
+        Beta
+      </strong>
+      <span class="govuk-phase-banner__text">
+        This is a new service – your <a class="nhsuk-link" href="https://online1.snapsurveys.com/Healthy_Start_Beta_Banner_Feedback">feedback</a> will help us to improve it.
+      </span>
+    </p>
+  </div>
+  {{ backLink({
+      "href": "javascript:history.go(-1)",
+      "text": "Go back"
+  }) }}
+{% endblock %}
+
+{% block content %}
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-two-thirds">
+    <div class="nhsuk-panel nhsuk-panel--interruption">
+
+      <h1 class="nhsuk-panel__heading nhsuk-panel__heading--l">You will need to upload evidence</span></h1>
+      <div class="nhsuk-panel__body">
+        <p>To check you are eligible for Healthy Start payments you'll need to upload evidence. This evidence can be uploaded as screenshots, photos or photocopies.</p>
+
+        <p>You'll need to provide:</p>
+
+        <ul class="nhsuk-list nhsuk-list--bullet">
+          <li>your passport</li>
+          <li>proof of your address, this could be a bank statement or recent utility bill</li>
+          <li>your child's British passport</li>
+          <li>proof that you have no recourse to public funds, for example a home office letter</li>
+          <li>proof of your earned income from the previous month, for example a recent bank statement</li>
+        </ul>
+
+        <p>If you have no earned income, you'll need to provide evidence of how you meet the financial criteria. Such as a Home Office letter with your immigration status from the past 3 months.<p>
+
+        <p>If you're unable to upload this evidence now, cancel this claim and apply later.</p>
+        <div class="nhsuk-button-group">
+          <a class="nhsuk-button nhsuk-button--reverse" data-module="nhsuk-button" href="evidence-overview" role="button" draggable="false">Continue</a>
+          <a href="#">Cancel</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
