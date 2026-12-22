@@ -1,0 +1,83 @@
+{% extends 'layout.html' %}
+
+{% block pageTitle %}
+You will need to upload evidence - Get help to buy food and milk (Healthy Start)
+{% endblock %}
+
+{% block beforeContent %}
+  <div class="govuk-phase-banner">
+    <p class="govuk-phase-banner__content">
+      <strong class="govuk-tag govuk-phase-banner__content__tag">
+        Beta
+      </strong>
+      <span class="govuk-phase-banner__text">
+        This is a new service – your <a class="nhsuk-link" href="https://online1.snapsurveys.com/Healthy_Start_Beta_Banner_Feedback">feedback</a> will help us to improve it.
+      </span>
+    </p>
+  </div>
+  {{ backLink({
+      "href": "javascript:history.go(-1)",
+      "text": "Go back"
+  }) }}
+{% endblock %}
+
+{% block content %}
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-two-thirds">
+
+    <div class="nhsuk-form-group">
+
+      <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--xl">
+          <h1 class="nhsuk-fieldset__heading">
+            Evidence
+          </h1>
+      </legend>
+      <p>You will need to provide evidence for all sections before you can continue.</p>
+
+      <h2 class="nhsuk-heading-m">Your passport</h2>
+      <table class="nhsuk-table">
+        <thead class="nhsuk-table__head">
+          <tr class="nhsuk-table__row">
+            <th class="nhsuk-table__header" scope="col">
+              Uploaded file
+            </th>
+            <th class="nhsuk-table__header" scope="col">
+              Actions
+            </th>
+          </tr>
+        </thead>
+        <tbody class="nhsuk-table__body">
+          <tr class="nhsuk-table__row">
+            <th class="nhsuk-table__header" scope="row">
+              <a href="#">passport.jpg</a>
+            </th>
+            <td class="nhsuk-table__cell">
+              <a href="#">Remove</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <p><a href="upload-evidence" class="">Add another file</a></p>
+
+      <h2 class="nhsuk-heading-m">Proof of your address</h2>
+      <p>Your evidence of address could be a bank statement or utility bill displaying the address you are currently residing in.</p>
+      <p><a href="upload-evidence" class="nhsuk-button nhsuk-button--secondary">Upload file</a></p>
+
+      <h2 class="nhsuk-heading-m">Your child's British passport</h2>
+      <p>Your child's British passport must display the photo and passport number.</p>
+      <p><a href="upload-evidence" class="nhsuk-button nhsuk-button--secondary">Upload file</a></p>
+
+      <h2 class="nhsuk-heading-m">Proof that you have no recourse to public funds</h2>
+      <p>This should show the condition of No Recourse to Public Funds (NRPF), it could be a home office letter or eVisa.</p>
+      <p><a href="upload-evidence" class="nhsuk-button nhsuk-button--secondary">Upload file</a></p>
+
+      <h2 class="nhsuk-heading-m">Proof of your earned income from the previous month</h2>
+      <p>This should show the condition of No Recourse to Public Funds (NRPF), it could be a home office letter or eVisa.</p>
+      <p><a href="upload-evidence" class="nhsuk-button nhsuk-button--secondary">Upload file</a></p>
+
+      <p>You can only continue after uploading evidence for each section.</p>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

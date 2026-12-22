@@ -1,0 +1,90 @@
+{% extends 'layout.html' %}
+
+{% block pageTitle %}
+You will need to upload evidence - Get help to buy food and milk (Healthy Start)
+{% endblock %}
+
+{% block beforeContent %}
+  <div class="govuk-phase-banner">
+    <p class="govuk-phase-banner__content">
+      <strong class="govuk-tag govuk-phase-banner__content__tag">
+        Beta
+      </strong>
+      <span class="govuk-phase-banner__text">
+        This is a new service – your <a class="nhsuk-link" href="https://online1.snapsurveys.com/Healthy_Start_Beta_Banner_Feedback">feedback</a> will help us to improve it.
+      </span>
+    </p>
+  </div>
+  {{ backLink({
+      "href": "javascript:history.go(-1)",
+      "text": "Go back"
+  }) }}
+{% endblock %}
+
+{% block content %}
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-two-thirds">
+
+    <div class="nhsuk-form-group">
+
+      <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--xl">
+          <h1 class="nhsuk-fieldset__heading">
+            Evidence
+          </h1>
+      </legend>
+      <p>You have uploaded evidence for everything required. If you have more evidence you can <a href="#">add more evidence</a>.</p>
+
+      <h2 class="nhsuk-heading-m">Evidence uploaded</h2>
+      <p>This is the evidence you have already uploaded and what it shows.</p>
+
+      <table class="nhsuk-table">
+        <thead class="nhsuk-table__head">
+          <tr class="nhsuk-table__row">
+            <th class="nhsuk-table__header" scope="col">
+              Uploaded file
+            </th>
+            <th class="nhsuk-table__header" scope="col">
+              Evidence of
+            </th>
+            <th class="nhsuk-table__header" scope="col">
+              Actions
+            </th>
+          </tr>
+        </thead>
+        <tbody class="nhsuk-table__body">
+          <tr class="nhsuk-table__row">
+            <th class="nhsuk-table__header" scope="row">
+              <a href="#">passport.jpg</a>
+            </th>
+            <td class="nhsuk-table__cell">
+              Your passport
+            </td>
+            <td class="nhsuk-table__cell">
+              <a href="#">Remove</a>
+            </td>
+          </tr>
+          <tr class="nhsuk-table__row">
+            <th class="nhsuk-table__header" scope="row">
+              <a href="#">my desk full of documents.jpg</a>
+            </th>
+            <td class="nhsuk-table__cell">
+              <ul class="nhsuk-list">
+                <li>proof of your address</li>
+                <li>your child's British passport</li>
+                <li>proof that you have no recourse to public funds</li>
+                <li>proof of earned income</li>
+              </ul>
+            </td>
+            <td class="nhsuk-table__cell">
+              <a href="#">Remove</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="nhsuk-button-group">
+      <a class="nhsuk-button" href="#">Continue</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

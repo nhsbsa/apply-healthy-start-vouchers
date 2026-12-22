@@ -33,29 +33,37 @@ What is your email address?
 
         <form action="current/email-address" method="post">
 
-        <div class="nhsuk-form-group">
-            <h1 class="nhsuk-label-wrapper">
-                <label class="nhsuk-label nhsuk-label--xl nhsuk-u-margin-bottom-3" for="emailaddress">
-                What is your email address? (optional)
+          <div class="nhsuk-form-group">
+              <h1 class="nhsuk-label-wrapper">
+                  <label class="nhsuk-label nhsuk-label--xl nhsuk-u-margin-bottom-3" for="emailaddress">
+                  What is your email address?
+                  </label>
+              </h1>
+              <div id="email-hint" class="nhsuk-hint">
+                We use this to send updates about your Healthy Start application and payments.
+              </div>
+              <input class="nhsuk-input" id="email" name="email" type="email" spellcheck="false" aria-describedby="email-hint" autocomplete="email">
+          </div>
+
+          <!--<div class="nhsuk-form-group">
+            <div class="nhsuk-checkboxes" data-module="nhsuk-checkboxes">
+              <div class="nhsuk-checkboxes__item">
+                <input class="nhsuk-checkboxes__input" id="no-email" name="no-email" type="checkbox" value="true">
+                <label class="nhsuk-label nhsuk-checkboxes__label" for="no-email">
+                  I want to receive additional email communications
                 </label>
-            </h1>
-            <input class="nhsuk-input nhsuk-input--width-20" id="emailaddress" name="emailaddress" type="text" autocomplete="email">
-        </div>
-
-            <details class="nhsuk-details">
-                <summary class="nhsuk-details__summary">
-                    <span class="nhsuk-details__summary-text">
-                    Why we ask for your email address
-                    </span>
-                </summary>
-                <div class="nhsuk-details__text">
-                    <p>We use this to send notifications about your application and payments.</p>
+                <div class="nhsuk-hint nhsuk-checkboxes__hint" id="nationality-4-item-hint">
+                  These could include information about charities, offers from retailers or other NHSBSA services
                 </div>
-            </details>
+              </div>
+            </div>
+          </div>-->
 
-            <button class="nhsuk-button" type="submit">
-                Continue
-            </button>
+          <p><a href="mobile-phone-number?contactMethod=text">I do not have an email address</a></p>
+
+          <button class="nhsuk-button" type="submit">
+              Continue
+          </button>
 
         </form>
 
